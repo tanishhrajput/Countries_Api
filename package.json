@@ -1,0 +1,21 @@
+{
+  "name": "reactproject",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+  "react": "parcel index.html",
+  "build": "parcel build index.html"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
