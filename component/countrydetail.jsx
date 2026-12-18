@@ -4,7 +4,7 @@ import { Link, useLocation, useParams } from "react-router-dom";
 import { Themecontext } from "../contents/themecontent";
 import CountryDetailShimmer from "./countryDetailShimmer";
 import CountriesListShimmer from "./CountriesListShimmer";
-import "./countrydetail.css"
+import "./CountryDetail.css"
 
 export default function Detail() {
    const [isdark] = useContext(Themecontext)
