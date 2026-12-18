@@ -1,6 +1,6 @@
 import React from 'react'
 
-import './Countrieslistshrimmer.css'
+import './countrieslistshrimmer.css'
 
 export default function CountriesListShimmer() {
   // new Array(10).fill('')
